@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# source photos and masks stay on your own computer
+*.jpg
+*.jpeg
+*.heic
+mask*.png
+photo*.png
+check*.png
